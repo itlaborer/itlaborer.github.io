@@ -18,6 +18,7 @@
   * [一条查询只返回一个分片：分布式库查表大小的透传解法](%E5%88%86%E5%B8%83%E5%BC%8F%E5%BA%93%E8%A1%A8%E5%A4%A7%E5%B0%8F%E9%80%8F%E4%BC%A0%E6%9F%A5%E8%AF%A2.md)
   * [函数没错，是站错了节点](%E5%88%86%E7%89%87%E8%A1%A8%E6%9F%A5%E5%A4%A7%E5%B0%8F%E5%BF%85%E9%A1%BB%E4%B8%8B%E6%8E%A8DN.md)
   * [Prometheus 松口了：单机不动，分布式交给 Rust 另起炉灶](Prometheus%E5%88%86%E5%B8%83%E5%BC%8FRust%E5%AE%9E%E9%AA%8C.md)
+  * [HDFS 磁盘顶到 90%：别跑全群均衡，用 include 做定向搬迁](HDFS%E5%AE%9A%E5%90%91%E5%9D%87%E8%A1%A1.md)
 
 * 学习笔记
 
