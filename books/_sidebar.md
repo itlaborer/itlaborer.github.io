@@ -17,6 +17,7 @@
   * [Hive 作业被杀之后，如何确认表目录到底少了什么](Hive%E4%BD%9C%E4%B8%9A%E8%A2%AB%E6%9D%80%E5%90%8E%E8%A1%A8%E7%9B%AE%E5%BD%95%E6%A0%B8%E6%9F%A5.md)
   * [一条查询只返回一个分片：分布式库查表大小的透传解法](%E5%88%86%E5%B8%83%E5%BC%8F%E5%BA%93%E8%A1%A8%E5%A4%A7%E5%B0%8F%E9%80%8F%E4%BC%A0%E6%9F%A5%E8%AF%A2.md)
   * [函数没错，是站错了节点](%E5%88%86%E7%89%87%E8%A1%A8%E6%9F%A5%E5%A4%A7%E5%B0%8F%E5%BF%85%E9%A1%BB%E4%B8%8B%E6%8E%A8DN.md)
+  * [Prometheus 松口了：单机不动，分布式交给 Rust 另起炉灶](Prometheus%E5%88%86%E5%B8%83%E5%BC%8FRust%E5%AE%9E%E9%AA%8C.md)
 
 * 学习笔记
 
