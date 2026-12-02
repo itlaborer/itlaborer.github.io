@@ -20,6 +20,7 @@
   * [Prometheus 松口了：单机不动，分布式交给 Rust 另起炉灶](Prometheus%E5%88%86%E5%B8%83%E5%BC%8FRust%E5%AE%9E%E9%AA%8C.md)
   * [HDFS 磁盘顶到 90%：别跑全群均衡，用 include 做定向搬迁](HDFS%E5%AE%9A%E5%90%91%E5%9D%87%E8%A1%A1.md)
   * [MongoDB 备份翻车现场：一份能直接照抄的 SOP](MongoDB%E5%A4%87%E4%BB%BDSOP.md)
+  * [两条命令打通异地组网：14.6k Star 的国产项目，我把它装在了所有机器上](EasyTier%E5%BC%82%E5%9C%B0%E7%BB%84%E7%BD%91.md)
 
 * 学习笔记
 
